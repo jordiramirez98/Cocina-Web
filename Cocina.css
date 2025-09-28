@@ -1,0 +1,135 @@
+/* Estilos generales */
+body {
+    /* background-color: rgb(137, 233, 73); */
+    font-family: cursive;
+    font-weight: 300;
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+body {
+    font-family: cursive;
+    font-weight: 300;
+    max-width: 900px;
+    margin: 0 auto;
+    background-color: #031720; /* Fondo oscuro */
+    color: #ffffff;           /* Texto claro para contraste */
+}
+
+
+
+/* Navegación */
+nav {
+    /* nav utilizado en las Apps responsive */
+    width: 100%;
+    height: 160px;
+    background-color: #d39715e1; /* el último es la transparencia */
+}
+
+nav ul li {
+    list-style-type: none;   /* Quitar viñetas */
+    display: inline-block;   /* Cada opción se ve una al lado de la otra */
+    transition: 0.85s all;   /* Tiempo del movimiento al pasar el mouse */
+    padding: 18px 20px;
+}
+
+nav ul li:hover {
+    background-color: #fff;
+}
+
+nav ul li a {
+    /* Estilos a los hipervínculos */
+    text-decoration: none;   /* Quitar la línea de los hipervínculos */
+    color: #000000;
+}
+
+/* Estados de enlaces */
+a:visited {
+    /* Al ser visitado cambia a este color */
+    color: #e0d0d0;
+}
+
+a:active {
+    /* Al dar click en el enlace cambia a este color */
+    color: #e26f0e;
+}
+
+/* Logo */
+.img-logo {
+    width: 100px;
+    padding-top: 30px;
+    padding-left: 5%;
+    
+}
+
+/* Ajuste del menú */
+nav ul {
+    padding-top: 90px;   /* Para que el menú baje un poco */
+    float: right;        /* Ubica el menú a la derecha */
+}
+
+/* Banner */
+.banner {
+    max-width: 100%;     /* Para que se ajuste al tamaño del body */
+}
+
+/* Artículos */
+.art-articulo {
+    display: inline-block;  /* Ambos en línea y en bloque */
+}
+
+/* Botones */
+.boton-container {
+    text-align: center;
+    background-color: #ea6e39;
+    margin: 0 auto;  /* Centrado */
+}
+
+.boton-container a {
+    text-decoration: none; /* Ningún adorno al botón */
+    color: #fff;
+}
+
+.boton {
+    padding: 15px; /* Botón más ancho */
+}
+
+.boton-container:hover {
+    background-color: #1fbea4; /* Animación al pasar el mouse */
+}
+
+/* Imágenes */
+.art-image img {
+    max-width: 100%;
+    margin: 0;
+    margin: 20px auto;
+}
+
+/* Contenido */
+.art-cont {
+    width: 740px;
+    vertical-align: top;
+}
+
+/* Encabezados */
+h2 {
+    margin: 0;
+    border-bottom: solid thin black; /* Subrayar el título de h2 */
+}
+
+/* Pie de página */
+footer {
+    background-color: oklch(79.194% 0.14282 78.932 / 0.883);
+    color: rgb(31, 12, 134);
+    clear: both;             /* Limpia y carga elementos no flotantes */
+    line-height: 30px;
+    text-align: center;
+    padding: 45px;
+}
+
+iframe {
+  display: block;      /* Hace que se comporte como bloque */
+  margin: 20px auto;   /* Lo centra horizontalmente */
+  border: none;        /* Quita el borde feo */
+}
+
